@@ -1,0 +1,16 @@
+terraform.version.gpg
+terraform.tfstate.gpg
+aws.env.gpg
+main.tf.gpg
+plan.save.gpg
+my-key.pem.gpg
+files_structures/variables.tf.gpg
+files_structures/routes.tf.gpg
+files_structures/ec2.tf.gpg
+files_structures/vpc.tf.gpg
+files_structures/nat.tf.gpg
+files_structures/security-groups.tf.gpg
+files_structures/subnets.tf.gpg
+files_structures/provider.tf.gpg
+files_structures/outputs.tf.gpg
+files_structures/terraform.tfvars.gpg
